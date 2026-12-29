@@ -106,6 +106,25 @@ The backend is a high-fidelity Python simulation engine that handles Keplerian o
    python -m unittest discover -s tests
    ```
 
+
+
+## Getting Started
+
+1. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. Verify setup and SGP4 propagation:
+   ```bash
+   python verify_setup.py
+   ```
+3. Launch the Mission Control server:
+   ```bash
+   python main.py
+   ```
+   Then open `http://127.0.0.1:8000` in your browser.
+   
+
 No external pip dependencies are required. The simulation is fully self-contained.
 
 ### Example CLI Terminal Output
