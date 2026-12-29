@@ -123,9 +123,7 @@ The backend is a high-fidelity Python simulation engine that handles Keplerian o
    python main.py
    ```
    Then open `http://127.0.0.1:8000` in your browser.
-   
 
-No external pip dependencies are required. The simulation is fully self-contained.
 
 ### Example CLI Terminal Output
 
